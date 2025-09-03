@@ -32,7 +32,7 @@ Additionally, it displays relevant images for the identified diseases, helping u
 
 1. **Clone this repository:**
     ```bash
-    git clone https://github.com/DanielaPavlenco/Mini-Expert-System-PlantMed.git
+    git clone https://github.com/Ela689/PlantMED_Expert_System.git
     cd Mini-Expert-System-PlantMed
     ```
 
@@ -73,7 +73,3 @@ This project is licensed under the [MIT License](LICENSE).
 - 🤖 Improve disease prediction with Machine Learning  
 
 ---
-
-## 👩‍💻 Author
-Developed by **Daniela Pavlenco** ✨  
-📌 GitHub: [DanielaPavlenco](https://github.com/DanielaPavlenco)  
